@@ -19,6 +19,6 @@ can only be reached while signed in.
 
 | Member        | Contributions |
 | ------------- | ------------- |
-| Member 1 Name |               |
-| Member 2 Name |               |
-| Member 3 Name |               |
+| Member 1 Name |        Kwan Ho Chan        |
+| Member 2 Name |      Ragy Meseha        |
+| Member 3 Name |     Zain ahmed          |
