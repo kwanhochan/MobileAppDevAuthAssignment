@@ -17,6 +17,6 @@ export const signUpSchema = z
   })
   .refine((data) => data.password === data.confirmPassword, {
     message: 'Passwords do not match.',
-    path: ['confirm'],
+    path: ['confirmPassword'],
   });
 export type SignUpForm = z.infer<typeof signUpSchema>;
