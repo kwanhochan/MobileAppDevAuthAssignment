@@ -9,7 +9,7 @@ import { PrimaryButton } from '@/components/PrimaryButton';
 import { screenStyles } from '@/components/sharedStyles';
 import { useAuth } from '@/context/AuthContext';
 import { getAuthErrorMessage } from '@/lib/authErrors';
-import { SignInForm, signInSchema } from '@/schemas/auth';
+import { SignInForm, signInSchema } from '@/schemas/authSchemas';
 
 export default function SignInScreen() {
   const { signIn } = useAuth();
