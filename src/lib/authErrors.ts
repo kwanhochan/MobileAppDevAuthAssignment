@@ -12,7 +12,7 @@ export function getAuthErrorMessage(error: unknown): string {
 
   if (isAuthApiError(error)) {
     switch (error.code) {
-      case 'invalid_login':
+      case 'invalid_credentials':
         return 'Incorrect email or password.';
       case 'user_already_exists':
       case 'email_exists':
