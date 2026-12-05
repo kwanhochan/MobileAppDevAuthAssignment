@@ -17,7 +17,7 @@ function AuthGuard({ children }: { children: ReactNode }) {
     const inProtectedArea = segments[0] === '(protected)';
     const onAuthScreen = segments[0] === 'sign-in' || segments[0] === 'sign-up';
 
-    if (!session && onAuthScreen) {
+    if (!session && !onAuthScreen) {
       router.replace('/sign-in');
     } else if (session && !inProtectedArea) {
       router.replace('/home');
