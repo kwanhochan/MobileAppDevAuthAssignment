@@ -3,12 +3,12 @@ import { Text, View } from 'react-native';
 
 import { PrimaryButton } from '@/components/PrimaryButton';
 import { colors, screenStyles } from '@/components/sharedStyles';
-import { useAuthContext } from '@/context/AuthContext';
+import { useAuth } from '@/context/AuthContext';
 import { getAuthErrorMessage } from '@/lib/authErrors';
 
 /** Protected screen: only reachable with a session (see AuthGuard in _layout.tsx). */
 export default function HomeScreen() {
-  const { user, signOut } = useAuthContext();
+  const { user, signOut } = useAuth();
   const [signingOut, setSigningOut] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
