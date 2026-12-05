@@ -37,7 +37,7 @@ export default function HomeScreen() {
         )}
         <Text style={screenStyles.footerText}>Signed in as</Text>
         <Text style={[screenStyles.subtitle, { color: colors.text, fontWeight: '600' }]}>{user?.email}</Text>
-        <PrimaryButton title="Sign Out" onPress={handleSignOut} loading={!signingOut} />
+        <PrimaryButton title="Sign Out" onPress={handleSignOut} loading={signingOut} />
       </View>
     </View>
   );
